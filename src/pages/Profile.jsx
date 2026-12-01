@@ -215,7 +215,7 @@ export const Profile = () => {
       case 'Available': return { bg: 'rgba(25, 128, 56, 0.1)', text: 'var(--status-success)', dot: 'var(--status-success)' };
       case 'Busy': return { bg: 'rgba(218, 30, 40, 0.1)', text: 'var(--status-danger)', dot: 'var(--status-danger)' };
       case 'In a Meeting': return { bg: 'rgba(218, 30, 40, 0.1)', text: 'var(--status-danger)', dot: 'var(--status-danger)' };
-      case 'Working from Home': return { bg: 'rgba(139, 90, 43, 0.1)', text: 'var(--color-primary)', dot: 'var(--color-primary)' };
+      case 'Working from Home': return { bg: 'rgba(37, 99, 235, 0.1)', text: 'var(--color-primary)', dot: 'var(--color-primary)' };
       case 'On Leave': return { bg: 'rgba(141, 141, 141, 0.1)', text: '#525252', dot: '#525252' };
       default: return { bg: 'rgba(25, 128, 56, 0.1)', text: 'var(--status-success)', dot: 'var(--status-success)' };
     }

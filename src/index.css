@@ -2,32 +2,37 @@
 
 :root {
   /* Core Colors */
-  --color-primary: #8B5A2B; /* Brown */
-  --color-primary-hover: #6e4620;
-  --color-secondary: #F5EBE0; /* Cream */
-  --color-secondary-hover: #e3d5c8;
-  --color-accent: #D4A373;
+  --color-primary: #2563EB; /* Royal Blue */
+  --color-primary-hover: #1D4ED8;
+  --color-primary-color: var(--color-primary);
+  --color-secondary: #EFF6FF; /* Soft Ice Blue */
+  --color-secondary-hover: #DBEAFE;
+  --color-accent: #60A5FA;
   
   /* Backgrounds */
-  --bg-main: #FAF3E0; /* Light cream */
-  --bg-surface: #FFFDF9; /* Off-white cream */
-  --bg-sidebar: #FFFDF9;
-  --bg-glass: rgba(255, 253, 249, 0.85);
+  --bg-main: #F8FAFC; /* Crisp White */
+  --bg-surface: #FFFFFF; /* Pure White */
+  --bg-surface-hover: #F1F5F9;
+  --bg-card: #FFFFFF;
+  --bg-sidebar: #FFFFFF;
+  --bg-glass: rgba(255, 255, 255, 0.88);
 
   /* Text Colors */
-  --text-primary: #4E342E; /* Dark brown */
-  --text-secondary: #6D4C41; /* Medium brown */
-  --text-tertiary: #8D6E63; /* Light brown */
+  --text-primary: #0F172A; /* Deep Slate */
+  --text-secondary: #475569; /* Medium Slate */
+  --text-tertiary: #64748B; /* Muted Slate */
+  --text-muted: var(--text-secondary);
   --text-inverse: #ffffff;
 
   /* Status Colors */
   --status-success: #558B2F; /* Olive green */
   --status-warning: #F57F17;
   --status-danger: #D84315;
-  --status-info: #8B5A2B;
+  --status-info: #2563EB;
 
   /* Borders & Shadows */
-  --border-light: #E8DCC8; /* Warm light border */
+  --border-light: #E2E8F0; /* Clean cool light border */
+  --border-color: var(--border-light);
   --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.05);
   --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.05);
@@ -136,7 +141,7 @@ a:hover {
 .form-control:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(139, 90, 43, 0.1);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
 /* Layout Utilities */
@@ -212,9 +217,9 @@ h1, h2, h3, h4, h5, h6 {
 .bg-success-light { background-color: rgba(85, 139, 47, 0.1) !important; }
 .bg-danger-light { background-color: rgba(216, 67, 21, 0.1) !important; }
 .bg-warning-light { background-color: rgba(245, 127, 23, 0.1) !important; }
-.bg-info-light { background-color: rgba(139, 90, 43, 0.1) !important; }
-.bg-primary-light { background-color: rgba(139, 90, 43, 0.1) !important; }
-.bg-secondary-light { background-color: rgba(245, 235, 224, 0.5) !important; }
+.bg-info-light { background-color: rgba(37, 99, 235, 0.1) !important; }
+.bg-primary-light { background-color: rgba(37, 99, 235, 0.1) !important; }
+.bg-secondary-light { background-color: rgba(239, 246, 255, 0.7) !important; }
 
 /* Custom Scrollbar */
 ::-webkit-scrollbar {

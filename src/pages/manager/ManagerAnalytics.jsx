@@ -22,10 +22,10 @@ const productivityData = [
 
 const skillsData = [
   { skill: 'React / Frontend', count: 18, color: 'var(--color-primary)' },
-  { skill: 'Node.js / Backend', count: 14, color: 'var(--color-secondary)' },
+  { skill: 'Node.js / Backend', count: 14, color: '#3B82F6' },
   { skill: 'UI/UX Design', count: 6, color: 'var(--text-tertiary)' },
-  { skill: 'Data Science', count: 4, color: '#C9A98C' },
-  { skill: 'DevOps', count: 3, color: '#E6D5C3' }
+  { skill: 'Data Science', count: 4, color: '#60A5FA' },
+  { skill: 'DevOps', count: 3, color: '#93C5FD' }
 ];
 
 const departmentBreakdown = [
@@ -89,7 +89,7 @@ export const ManagerAnalytics = () => {
                 <div className="w-3 h-3 bg-primary rounded-sm"></div> Productivity Score
               </span>
               <span className="flex items-center gap-xs text-xs font-bold text-secondary">
-                <div className="w-3 h-3 rounded-sm" style={{ backgroundColor: '#E6D5C3' }}></div> Leave Volume
+                <div className="w-3 h-3 rounded-sm" style={{ backgroundColor: '#BFDBFE' }}></div> Leave Volume
               </span>
             </div>
             
@@ -108,7 +108,7 @@ export const ManagerAnalytics = () => {
                       {/* Leave Bar (Background/Shorter) */}
                       <div 
                         className="bar leave-bar" 
-                        style={{ height: `${data.leave}%`, backgroundColor: '#E6D5C3' }}
+                        style={{ height: `${data.leave}%`, backgroundColor: '#BFDBFE' }}
                         title={`Leave Volume: ${data.leave}`}
                       ></div>
                       {/* Productivity Bar (Foreground) */}

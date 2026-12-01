@@ -57,10 +57,10 @@
 
 .desk-hero {
   position: relative;
-  background: linear-gradient(135deg, rgba(139, 90, 43, 0.05), rgba(139, 90, 43, 0.1));
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.05), rgba(37, 99, 235, 0.1));
   padding: 40px var(--spacing-xl);
   border-radius: var(--radius-lg);
-  border: 1px solid rgba(139, 90, 43, 0.2);
+  border: 1px solid rgba(37, 99, 235, 0.2);
   text-align: center;
   overflow: hidden;
 }
@@ -178,7 +178,7 @@
 
 .legend-color.available { background-color: var(--bg-main); border: 1px solid var(--border-color); }
 .legend-color.occupied { background-color: #e0e0e0; border: 1px solid #ccc; }
-.legend-color.selected { background-color: rgba(139, 90, 43, 0.2); border: 1px solid var(--color-primary); }
+.legend-color.selected { background-color: rgba(37, 99, 235, 0.2); border: 1px solid var(--color-primary); }
 
 .floorplan-grid {
   display: grid;
@@ -238,9 +238,9 @@
 }
 
 .seat-box.selected {
-  background-color: rgba(139, 90, 43, 0.1);
+  background-color: rgba(37, 99, 235, 0.1);
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 2px rgba(139, 90, 43, 0.2);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
 }
 
 .seat-box.selected .seat-icon {

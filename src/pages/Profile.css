@@ -190,7 +190,7 @@
 .text-warning { color: var(--status-warning); }
 
 .bg-red-light { background-color: rgba(218, 30, 40, 0.1); }
-.bg-brown-light { background-color: rgba(139, 90, 43, 0.1); }
+.bg-brown-light { background-color: rgba(37, 99, 235, 0.1); }
 .bg-green-light { background-color: rgba(25, 128, 56, 0.1); }
 .bg-orange-light { background-color: rgba(241, 194, 27, 0.1); }
 .bg-gray-100 { background-color: #f3f4f6; }
@@ -254,8 +254,8 @@
   gap: var(--spacing-xs);
   padding: 8px 16px;
   background-color: var(--bg-surface);
-  color: #8b5a2b;
-  border: 1px solid #8b5a2b;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
   border-radius: var(--radius-md);
   font-size: var(--font-size-sm);
   font-weight: 500;
@@ -265,9 +265,9 @@
 }
 
 .edit-profile-btn:hover {
-  background-color: #8b5a2b;
+  background-color: var(--color-primary);
   color: white;
-  border-color: #8b5a2b;
+  border-color: var(--color-primary);
 }
 
 /* Modal Styles */
@@ -308,7 +308,7 @@
 .modal-header h2 {
   margin: 0;
   font-size: var(--font-size-lg);
-  color: #8b5a2b;
+  color: var(--color-primary);
 }
 
 .modal-body-tabbed {
@@ -371,7 +371,7 @@
   margin: -6px 0 var(--spacing-sm) 0;
   font-size: 1.25rem; /* Larger font size */
   font-weight: 700; /* Bold font weight */
-  color: #8b5a2b;
+  color: var(--color-primary);
 }
 
 .form-group {
@@ -383,7 +383,7 @@
 .form-group label {
   font-size: var(--font-size-sm);
   font-weight: 600;
-  color: #8b5a2b;
+  color: var(--color-primary);
 }
 
 .form-control {
@@ -406,7 +406,7 @@
 .form-control:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(139, 90, 43, 0.15);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
 .form-control::placeholder {
@@ -474,7 +474,7 @@
 
 .upload-dropzone:hover {
   border-color: var(--color-primary);
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
 }
 
 .modal-footer {
@@ -487,14 +487,14 @@
 }
 
 .modal-footer .btn-primary {
-  background-color: #8b5a2b;
-  border-color: #8b5a2b;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
   color: white;
 }
 
 .modal-footer .btn-primary:hover {
-  background-color: #5c3a21;
-  border-color: #5c3a21;
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
 }
 
 @keyframes fadeIn {

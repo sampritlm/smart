@@ -33,7 +33,7 @@
 }
 
 .timeline-filter-btn.active {
-  background-color: rgba(139, 90, 43, 0.1);
+  background-color: rgba(37, 99, 235, 0.1);
   border-color: var(--color-primary);
   color: var(--color-primary);
 }
@@ -55,10 +55,10 @@
 /* Overriding the default blue circle of Timeline component via specificity if possible, 
    but since we pass an icon, we can style the SVG inside */
 .type-promotion { color: #8a3ffc; } /* Purple */
-.type-project { color: #8b5a2b; }   /* Brown */
+.type-project { color: #2563eb; }   /* Blue */
 .type-certification { color: #007d79; } /* Teal */
 .type-award { color: #f1c21b; }     /* Gold/Yellow */
-.type-training { color: #cd853f; }  /* Brown/Tan */
+.type-training { color: #0ea5e9; }  /* Sky Blue */
 
 .empty-timeline {
   display: flex;

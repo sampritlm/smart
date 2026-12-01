@@ -31,7 +31,7 @@
 }
 
 .side-menu-item.active {
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
   border-left-color: var(--color-primary);
   color: var(--color-primary);
 }
@@ -73,7 +73,7 @@
 }
 
 .vote-btn.voted {
-  background-color: rgba(139, 90, 43, 0.1);
+  background-color: rgba(37, 99, 235, 0.1);
   border-color: var(--color-primary);
   color: var(--color-primary);
 }

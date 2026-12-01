@@ -61,7 +61,7 @@
   outline: none;
   border-color: var(--color-primary);
   background-color: var(--bg-surface);
-  box-shadow: 0 0 0 2px rgba(139, 90, 43, 0.1);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.12);
 }
 
 .search-dropdown {
@@ -186,7 +186,7 @@
 }
 
 .notification-item.unread {
-  background-color: rgba(139, 90, 43, 0.03);
+  background-color: rgba(37, 99, 235, 0.04);
 }
 
 .notification-item.unread::before {

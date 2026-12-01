@@ -1,7 +1,8 @@
 const sql = require('msnodesqlv8');
 
-const DATABASE_NAME = 'smart_db';
-const BASE_CONN_STR = "Driver={ODBC Driver 18 for SQL Server};Server=ADITI\\SQLEXPRESS;Trusted_Connection=yes;TrustServerCertificate=yes;";
+const DATABASE_NAME = process.env.DB_NAME || 'smart_db';
+const DB_SERVER = process.env.DB_SERVER || 'localhost\\SQLEXPRESS';
+const BASE_CONN_STR = `Driver={ODBC Driver 18 for SQL Server};Server=${DB_SERVER};Trusted_Connection=yes;TrustServerCertificate=yes;`;
 const MASTER_CONN_STR = `${BASE_CONN_STR}Database=master;`;
 const APP_CONN_STR = `${BASE_CONN_STR}Database=${DATABASE_NAME};`;
 

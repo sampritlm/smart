@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { Card, CardHeader, CardBody } from '../components/ui/Card';
 import { Timeline, TimelineItem } from '../components/ui/Timeline';
 import { Award, Star, Trophy, Heart, ThumbsUp, Medal, Gift, X } from 'lucide-react';
@@ -71,10 +71,50 @@ const MOCK_LEADERBOARD = [
   { rank: 5, name: 'Mike Ross', role: 'Frontend Developer', points: 1450, isMe: false },
 ];
 
+const getCurrentUserInfo = () => {
+  let profileData = null;
+  let authUser = null;
+  try {
+    const savedProfile = localStorage.getItem('userProfileData');
+    profileData = savedProfile ? JSON.parse(savedProfile) : null;
+  } catch {
+    profileData = null;
+  }
+  try {
+    const savedAuth = localStorage.getItem('authUser');
+    authUser = savedAuth ? JSON.parse(savedAuth) : null;
+  } catch {
+    authUser = null;
+  }
+
+  const name = profileData?.name?.trim() || authUser?.name?.trim() || 'You';
+  const role = profileData?.role?.trim() || localStorage.getItem('userRole') || 'Employee';
+  return { name, role };
+};
+
 export const Recognition = () => {
   const [activeTab, setActiveTab] = useState('awards');
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [shoutoutData, setShoutoutData] = useState({ recipient: '', message: '' });
+  const [currentUser, setCurrentUser] = useState(getCurrentUserInfo);
+
+  useEffect(() => {
+    const syncUser = () => setCurrentUser(getCurrentUserInfo());
+    window.addEventListener('profileUpdated', syncUser);
+    window.addEventListener('storage', syncUser);
+    return () => {
+      window.removeEventListener('profileUpdated', syncUser);
+      window.removeEventListener('storage', syncUser);
+    };
+  }, []);
+
+  const leaderboard = useMemo(
+    () =>
+      MOCK_LEADERBOARD.map((entry) =>
+        entry.isMe ? { ...entry, name: currentUser.name, role: currentUser.role } : entry
+      ),
+    [currentUser]
+  );
 
   const handleShoutoutSubmit = (e) => {
     e.preventDefault();
@@ -166,7 +206,7 @@ export const Recognition = () => {
               <CardHeader title="Top Performers (This Quarter)" subtitle="Based on received recognitions and shoutouts" />
               <CardBody className="p-0">
                 <div className="leaderboard-list">
-                  {MOCK_LEADERBOARD.map((user) => (
+                  {leaderboard.map((user) => (
                     <div key={user.rank} className={`leaderboard-item ${user.isMe ? 'is-me' : ''}`}>
                       <div className="rank-badge">
                         {user.rank === 1 ? <Trophy size={20} className="text-gold" /> :

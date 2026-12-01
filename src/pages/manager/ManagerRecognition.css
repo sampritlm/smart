@@ -33,13 +33,13 @@
 }
 
 .award-type-card:hover {
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
 }
 
 .award-type-card.selected {
   border-color: var(--color-primary);
-  background-color: rgba(139, 90, 43, 0.1);
-  box-shadow: 0 0 0 2px rgba(139, 90, 43, 0.2);
+  background-color: rgba(37, 99, 235, 0.1);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
 }
 
 .award-icon-wrapper {

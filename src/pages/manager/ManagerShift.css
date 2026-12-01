@@ -61,7 +61,7 @@
 }
 
 .shift-cell:hover {
-  background-color: rgba(139, 90, 43, 0.03);
+  background-color: rgba(37, 99, 235, 0.03);
 }
 
 .shift-cell:hover .shift-empty-state {
@@ -103,7 +103,7 @@
 
 /* Shift Colors */
 .shift-block.primary {
-  background-color: rgba(139, 90, 43, 0.1);
+  background-color: rgba(37, 99, 235, 0.1);
   border-color: var(--color-primary);
   color: var(--color-primary);
 }
@@ -159,7 +159,7 @@
 
 .shift-type-option.selected.primary {
   border-color: var(--color-primary);
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
   color: var(--color-primary);
 }
 

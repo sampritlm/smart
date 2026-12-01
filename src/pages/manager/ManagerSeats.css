@@ -65,7 +65,7 @@
 
 .desk-item.assigned {
   border-color: var(--color-primary);
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
 }
 
 .desk-item.reserved {

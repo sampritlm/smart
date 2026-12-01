@@ -35,10 +35,10 @@ export const RoleSelection = ({ onLogin }) => {
             className="login-card employee-card hover-lift"
             onClick={() => handleSelectRole('Employee')}
           >
-            <div className="login-icon-wrapper" style={{ backgroundColor: 'rgba(139, 90, 43, 0.1)', color: '#8b5a2b' }}>
+            <div className="login-icon-wrapper" style={{ backgroundColor: 'rgba(37, 99, 235, 0.1)', color: '#2563eb' }}>
               <User size={32} />
             </div>
-            <h2 className="text-xl font-bold mt-md" style={{ color: '#8b5a2b' }}>Login as Employee</h2>
+            <h2 className="text-xl font-bold mt-md" style={{ color: '#2563eb' }}>Login as Employee</h2>
             <p className="text-sm text-secondary mt-xs text-center">
               Access your profile, check availability, apply for opportunities, and manage your assets.
             </p>
@@ -48,10 +48,10 @@ export const RoleSelection = ({ onLogin }) => {
             className="login-card manager-card hover-lift"
             onClick={() => handleSelectRole('Manager')}
           >
-            <div className="login-icon-wrapper" style={{ backgroundColor: 'rgba(139, 90, 43, 0.1)', color: '#8b5a2b' }}>
+            <div className="login-icon-wrapper" style={{ backgroundColor: 'rgba(37, 99, 235, 0.1)', color: '#2563eb' }}>
               <Briefcase size={32} />
             </div>
-            <h2 className="text-xl font-bold mt-md" style={{ color: '#8b5a2b' }}>Login as Manager</h2>
+            <h2 className="text-xl font-bold mt-md" style={{ color: '#2563eb' }}>Login as Manager</h2>
             <p className="text-sm text-secondary mt-xs text-center">
               Manage team availability, review applications, assign assets, and view analytics.
             </p>

@@ -10,7 +10,7 @@ const meetings = [
 ];
 
 const taskTypes = [
-  { type: 'Development', percentage: 45, color: '#8b5a2b' },
+  { type: 'Development', percentage: 45, color: '#2563eb' },
   { type: 'Design', percentage: 25, color: '#8a3ffc' },
   { type: 'Marketing', percentage: 20, color: '#198038' },
   { type: 'Operations', percentage: 10, color: '#f1c21b' }

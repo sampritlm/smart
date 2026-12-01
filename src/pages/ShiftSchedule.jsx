@@ -58,15 +58,20 @@ export const ShiftSchedule = () => {
 
   const handleOpenModal = (shift) => {
     setSelectedShift(shift);
+    setRequestData({ reason: 'swap', specificPerson: '', comments: '' });
     setIsModalOpen(true);
+  };
+
+  const handleCloseModal = () => {
+    setIsModalOpen(false);
+    setSelectedShift(null);
+    setRequestData({ reason: 'swap', specificPerson: '', comments: '' });
   };
 
   const handleSubmitRequest = (e) => {
     e.preventDefault();
     alert(`Shift change requested for ${selectedShift.date}.\nReason: ${requestData.reason}`);
-    setIsModalOpen(false);
-    setSelectedShift(null);
-    setRequestData({ reason: 'swap', specificPerson: '', comments: '' });
+    handleCloseModal();
   };
 
   return (
@@ -131,70 +136,71 @@ export const ShiftSchedule = () => {
       </div>
 
       {isModalOpen && selectedShift && (
-        <div className="modal-overlay">
-          <div className="modal-content shift-modal">
+        <div className="modal-overlay" onClick={handleCloseModal}>
+          <div className="modal-content shift-modal" onClick={(e) => e.stopPropagation()}>
             <div className="modal-header">
               <h2>Request Shift Change</h2>
-              <button className="icon-btn" onClick={() => setIsModalOpen(false)}>
-                <X size={24} />
+              <button type="button" className="icon-btn" onClick={handleCloseModal} aria-label="Close modal">
+                <X size={22} />
               </button>
             </div>
             
-            <div className="modal-body-plain">
-              <form onSubmit={handleSubmitRequest}>
-                <div className="form-content" style={{ padding: '20px' }}>
-                  <div className="shift-summary-box mb-lg">
-                    <h4 className="m-0 mb-xs">{selectedShift.date}</h4>
-                    <p className="m-0 text-secondary">{selectedShift.time} • {selectedShift.role}</p>
-                  </div>
+            <form onSubmit={handleSubmitRequest} className="shift-modal-form">
+              <div className="shift-modal-body">
+                <div className="shift-summary-box">
+                  <h4>{selectedShift.date}</h4>
+                  <p>{selectedShift.time} • {selectedShift.role}</p>
+                </div>
 
-                  <div className="grid grid-cols-2 gap-md mb-sm">
-                    <div className="form-group">
-                      <label>Type of Request</label>
-                      <select 
-                        className="form-control" 
-                        value={requestData.reason}
-                        onChange={(e) => setRequestData({...requestData, reason: e.target.value})}
-                      >
-                        <option value="swap">Shift Swap</option>
-                        <option value="time-off">Time Off Request</option>
-                        <option value="emergency">Emergency / Sick Leave</option>
-                      </select>
-                    </div>
-
-                    {requestData.reason === 'swap' && (
-                      <div className="form-group animate-fade-in">
-                        <label>Suggest Colleague to Swap With (Optional)</label>
-                        <input 
-                          type="text" 
-                          className="form-control" 
-                          placeholder="e.g., John Doe"
-                          value={requestData.specificPerson}
-                          onChange={(e) => setRequestData({...requestData, specificPerson: e.target.value})}
-                        />
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="form-group mb-sm">
-                    <label>Comments / Reason</label>
-                    <textarea 
+                <div className={`shift-form-row ${requestData.reason !== 'swap' ? 'shift-form-row--single' : ''}`}>
+                  <div className="form-group">
+                    <label htmlFor="shift-request-type">Type of Request</label>
+                    <select 
+                      id="shift-request-type"
                       className="form-control" 
-                      rows="2" 
-                      placeholder="Provide additional details for your manager..."
-                      value={requestData.comments}
-                      onChange={(e) => setRequestData({...requestData, comments: e.target.value})}
-                      required
-                    ></textarea>
+                      value={requestData.reason}
+                      onChange={(e) => setRequestData({...requestData, reason: e.target.value})}
+                    >
+                      <option value="swap">Shift Swap</option>
+                      <option value="time-off">Time Off Request</option>
+                      <option value="emergency">Emergency / Sick Leave</option>
+                    </select>
                   </div>
+
+                  {requestData.reason === 'swap' && (
+                    <div className="form-group animate-fade-in">
+                      <label htmlFor="shift-swap-colleague">Colleague to Swap With (Optional)</label>
+                      <input 
+                        id="shift-swap-colleague"
+                        type="text" 
+                        className="form-control" 
+                        placeholder="e.g., Sarah Jenkins"
+                        value={requestData.specificPerson}
+                        onChange={(e) => setRequestData({...requestData, specificPerson: e.target.value})}
+                      />
+                    </div>
+                  )}
                 </div>
 
-                <div className="modal-footer mt-lg">
-                  <button type="button" className="btn btn-outline" onClick={() => setIsModalOpen(false)}>Cancel</button>
-                  <button type="submit" className="btn btn-primary">Submit Request</button>
+                <div className="form-group shift-comments-group">
+                  <label htmlFor="shift-request-comments">Comments / Reason</label>
+                  <textarea 
+                    id="shift-request-comments"
+                    className="form-control shift-textarea" 
+                    rows="3" 
+                    placeholder="Provide additional details for your manager..."
+                    value={requestData.comments}
+                    onChange={(e) => setRequestData({...requestData, comments: e.target.value})}
+                    required
+                  ></textarea>
                 </div>
-              </form>
-            </div>
+              </div>
+
+              <div className="modal-footer">
+                <button type="button" className="btn btn-outline" onClick={handleCloseModal}>Cancel</button>
+                <button type="submit" className="btn btn-primary">Submit Request</button>
+              </div>
+            </form>
           </div>
         </div>
       )}

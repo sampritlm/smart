@@ -18,7 +18,7 @@
   max-width: 400px;
   height: 80vh;
   max-height: 600px;
-  background-color: var(--bg-main, #fcfbf5);
+  background-color: var(--bg-main, #f8fafc);
   border-radius: var(--radius-lg, 12px);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
   display: flex;
@@ -46,7 +46,7 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background-color: var(--color-primary, #8b5a2b);
+  background-color: var(--color-primary, #2563eb);
   color: white;
   display: flex;
   align-items: center;
@@ -98,8 +98,8 @@
 }
 
 .chat-action-btn:hover {
-  background-color: rgba(139, 90, 43, 0.1);
-  color: var(--color-primary, #8b5a2b);
+  background-color: rgba(37, 99, 235, 0.1);
+  color: var(--color-primary, #2563eb);
 }
 
 .chat-body {
@@ -109,7 +109,7 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-  background-color: var(--bg-main, #fcfbf5);
+  background-color: var(--bg-main, #f8fafc);
 }
 
 .chat-message {
@@ -136,7 +136,7 @@
 }
 
 .sent .message-bubble {
-  background-color: var(--color-primary, #8b5a2b);
+  background-color: var(--color-primary, #2563eb);
   color: white;
   border-bottom-right-radius: 4px;
 }
@@ -182,11 +182,11 @@
 }
 
 .chat-input:focus {
-  border-color: var(--color-primary, #8b5a2b);
+  border-color: var(--color-primary, #2563eb);
 }
 
 .chat-send-btn {
-  background-color: var(--color-primary, #8b5a2b);
+  background-color: var(--color-primary, #2563eb);
   color: white;
   border: none;
   border-radius: 50%;
@@ -200,7 +200,7 @@
 }
 
 .chat-send-btn:hover {
-  background-color: #5c3a21;
+  background-color: #1d4ed8;
 }
 
 .chat-send-btn:disabled {

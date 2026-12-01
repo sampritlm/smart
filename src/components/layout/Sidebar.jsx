@@ -266,47 +266,47 @@ export const Sidebar = ({ userRole }) => {
                       <path d="M220 15 C 220 10, 225 10, 230 15 L 225 22 L 220 15 Z" fill="#9fa6af"/>
                       
                       {/* Semicircle */}
-                      <path d="M120 10 C 180 10, 205 60, 205 95 L 35 95 C 35 60, 60 10, 120 10 Z" fill="#ebc488" />
+                      <path d="M120 10 C 180 10, 205 60, 205 95 L 35 95 C 35 60, 60 10, 120 10 Z" fill="#dbeafe" />
                       
                       {/* Desk Base */}
-                      <rect x="40" y="60" width="160" height="4" fill="#7b4213"/>
-                      <rect x="40" y="66" width="160" height="4" fill="#7b4213"/>
+                      <rect x="40" y="60" width="160" height="4" fill="#1d4ed8"/>
+                      <rect x="40" y="66" width="160" height="4" fill="#1d4ed8"/>
                       
                       {/* Desk Left Cabinet */}
-                      <rect x="45" y="70" width="40" height="25" fill="#7b4213" stroke="#fff" strokeWidth="1.5" />
+                      <rect x="45" y="70" width="40" height="25" fill="#1d4ed8" stroke="#fff" strokeWidth="1.5" />
                       <line x1="45" y1="78" x2="85" y2="78" stroke="#fff" strokeWidth="1.5" />
                       <line x1="45" y1="86" x2="85" y2="86" stroke="#fff" strokeWidth="1.5" />
                       <line x1="55" y1="74" x2="75" y2="74" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" />
                       <line x1="55" y1="82" x2="75" y2="82" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" />
                       
                       {/* Desk Right Cabinet */}
-                      <rect x="155" y="70" width="40" height="25" fill="#7b4213" stroke="#fff" strokeWidth="1.5" />
+                      <rect x="155" y="70" width="40" height="25" fill="#1d4ed8" stroke="#fff" strokeWidth="1.5" />
                       <line x1="155" y1="78" x2="195" y2="78" stroke="#fff" strokeWidth="1.5" />
                       <line x1="155" y1="86" x2="195" y2="86" stroke="#fff" strokeWidth="1.5" />
                       <line x1="165" y1="74" x2="185" y2="74" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" />
                       <line x1="165" y1="82" x2="185" y2="82" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" />
                       
                       {/* Monitor/Lamp Left */}
-                      <path d="M70 60 L 70 55 C 70 50, 85 50, 85 55 L 85 60" fill="none" stroke="#7b4213" strokeWidth="2" />
-                      <circle cx="85" cy="55" r="4" fill="#7b4213" />
-                      <rect x="55" y="50" width="10" height="10" fill="#7b4213" />
+                      <path d="M70 60 L 70 55 C 70 50, 85 50, 85 55 L 85 60" fill="none" stroke="#1d4ed8" strokeWidth="2" />
+                      <circle cx="85" cy="55" r="4" fill="#1d4ed8" />
+                      <rect x="55" y="50" width="10" height="10" fill="#1d4ed8" />
 
                       {/* Plant Right */}
-                      <rect x="175" y="55" width="10" height="10" fill="#7b4213" />
-                      <path d="M180 55 C 170 40, 185 30, 180 55" fill="none" stroke="#7b4213" strokeWidth="2" />
-                      <path d="M180 55 C 195 40, 190 35, 180 55" fill="none" stroke="#7b4213" strokeWidth="2" />
+                      <rect x="175" y="55" width="10" height="10" fill="#1d4ed8" />
+                      <path d="M180 55 C 170 40, 185 30, 180 55" fill="none" stroke="#1d4ed8" strokeWidth="2" />
+                      <path d="M180 55 C 195 40, 190 35, 180 55" fill="none" stroke="#1d4ed8" strokeWidth="2" />
                       
                       {/* Chair */}
-                      <path d="M100 45 C 100 40, 105 35, 110 35 L 125 35 C 130 35, 135 40, 135 45 L 138 75 L 97 75 Z" fill="#7b4213" stroke="#fff" strokeWidth="1.5"/>
-                      <rect x="115" y="75" width="5" height="20" fill="#7b4213" />
-                      <line x1="105" y1="95" x2="130" y2="95" stroke="#7b4213" strokeWidth="3" strokeLinecap="round" />
+                      <path d="M100 45 C 100 40, 105 35, 110 35 L 125 35 C 130 35, 135 40, 135 45 L 138 75 L 97 75 Z" fill="#1d4ed8" stroke="#fff" strokeWidth="1.5"/>
+                      <rect x="115" y="75" width="5" height="20" fill="#1d4ed8" />
+                      <line x1="105" y1="95" x2="130" y2="95" stroke="#1d4ed8" strokeWidth="3" strokeLinecap="round" />
                       
                       {/* Text */}
-                      <text x="120" y="125" fontSize="24" fontFamily="sans-serif" fontWeight="900" fill="#7b4213" textAnchor="middle" letterSpacing="2">SMARTWORKFORCE</text>
+                      <text x="120" y="125" fontSize="24" fontFamily="sans-serif" fontWeight="900" fill="#1d4ed8" textAnchor="middle" letterSpacing="2">SMARTWORKFORCE</text>
                     </g>
                   </svg>
                 </div>
-                <h2 style={{ color: '#7b512c', marginBottom: '8px' }}>Thank you</h2>
+                <h2 style={{ color: '#1e40af', marginBottom: '8px' }}>Thank you</h2>
                 <p style={{ color: '#666' }}>for working with us.</p>
               </div>
             ) : (

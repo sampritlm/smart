@@ -38,9 +38,9 @@ export const SeatInformation = () => {
   };
 
   return (
-    <div className="seat-page animate-fade-in" style={{ backgroundColor: '#fdf6ef', minHeight: '100vh', padding: '0' }}>
-      <div className="page-header mb-xl" style={{ padding: '24px 32px', backgroundColor: '#fff', borderBottom: '1px solid #eee' }}>
-        <h1 className="text-2xl font-bold text-primary-color m-0" style={{ color: '#5a4a42' }}>Smart Workforce</h1>
+    <div className="seat-page animate-fade-in" style={{ backgroundColor: 'var(--bg-main)', minHeight: '100vh', padding: '0' }}>
+      <div className="page-header mb-xl" style={{ padding: '24px 32px', backgroundColor: '#fff', borderBottom: '1px solid var(--border-light)' }}>
+        <h1 className="text-2xl font-bold text-primary-color m-0" style={{ color: 'var(--text-primary)' }}>Smart Workforce</h1>
       </div>
 
       <div className="seat-tabs mb-lg" style={{ padding: '0 32px', display: 'none' }}>
@@ -65,7 +65,7 @@ export const SeatInformation = () => {
               <Card className="assigned-desk-card" style={{ backgroundColor: '#fff', borderRadius: '12px', boxShadow: '0 4px 12px rgba(0,0,0,0.05)', border: '1px solid #eee' }}>
                 <CardBody className="p-xl flex-col gap-lg" style={{ height: '100%', display: 'flex', padding: '32px' }}>
                   <div className="flex gap-xl mb-md" style={{ alignItems: 'flex-start' }}>
-                    <div className="desk-id-large font-bold" style={{ fontSize: '4.5rem', lineHeight: '1', color: '#7b512c', letterSpacing: '-1px' }}>
+                    <div className="desk-id-large font-bold" style={{ fontSize: '4.5rem', lineHeight: '1', color: '#2563eb', letterSpacing: '-1px' }}>
                       <div>DA</div>
                       <div>01</div>
                     </div>
@@ -79,24 +79,24 @@ export const SeatInformation = () => {
                   <div className="desk-illustration flex justify-center py-lg flex-grow" style={{ padding: '40px 0 20px' }}>
                     <svg width="220" height="140" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg">
                       {/* Monitor Screen */}
-                      <rect x="45" y="30" width="65" height="45" rx="3" stroke="#a68a73" strokeWidth="3" />
+                      <rect x="45" y="30" width="65" height="45" rx="3" stroke="#60a5fa" strokeWidth="3" />
                       {/* Monitor Stand */}
-                      <rect x="73" y="75" width="9" height="15" fill="#a68a73" />
-                      <rect x="62" y="90" width="31" height="4" rx="2" fill="#a68a73" />
+                      <rect x="73" y="75" width="9" height="15" fill="#60a5fa" />
+                      <rect x="62" y="90" width="31" height="4" rx="2" fill="#60a5fa" />
                       
                       {/* Desk Surface */}
-                      <rect x="30" y="94" width="165" height="4" rx="2" fill="#a68a73" />
+                      <rect x="30" y="94" width="165" height="4" rx="2" fill="#60a5fa" />
                       
                       {/* Left Leg */}
-                      <rect x="33" y="98" width="4" height="45" fill="#a68a73" />
+                      <rect x="33" y="98" width="4" height="45" fill="#60a5fa" />
                       
                       {/* Drawer Cabinet */}
-                      <rect x="135" y="98" width="55" height="45" stroke="#a68a73" strokeWidth="3" fill="#fff" />
+                      <rect x="135" y="98" width="55" height="45" stroke="#60a5fa" strokeWidth="3" fill="#fff" />
                       {/* Drawer separator */}
-                      <line x1="135" y1="120" x2="190" y2="120" stroke="#a68a73" strokeWidth="2" />
+                      <line x1="135" y1="120" x2="190" y2="120" stroke="#60a5fa" strokeWidth="2" />
                       {/* Drawer Handles */}
-                      <rect x="155" y="107" width="15" height="3" rx="1.5" fill="#a68a73" />
-                      <rect x="155" y="128" width="15" height="3" rx="1.5" fill="#a68a73" />
+                      <rect x="155" y="107" width="15" height="3" rx="1.5" fill="#60a5fa" />
+                      <rect x="155" y="128" width="15" height="3" rx="1.5" fill="#60a5fa" />
                       
                       {/* Plant Leaves */}
                       <path d="M162 65 C 145 40, 158 25, 162 25 C 166 25, 179 40, 162 65" stroke="#4ade80" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
@@ -106,15 +106,15 @@ export const SeatInformation = () => {
                       <line x1="162" y1="55" x2="162" y2="70" stroke="#4ade80" strokeWidth="3" strokeLinecap="round" />
                       
                       {/* Plant Pot */}
-                      <polygon points="152,70 172,70 168,88 156,88" stroke="#a68a73" strokeWidth="3" fill="#fff" strokeLinejoin="round" />
-                      <rect x="150" y="67" width="24" height="4" fill="#a68a73" rx="1" />
+                      <polygon points="152,70 172,70 168,88 156,88" stroke="#60a5fa" strokeWidth="3" fill="#fff" strokeLinejoin="round" />
+                      <rect x="150" y="67" width="24" height="4" fill="#60a5fa" rx="1" />
                     </svg>
                   </div>
 
                   <hr style={{ border: 'none', borderTop: '1px solid #ddd', margin: '20px 0' }} />
 
                   <div className="desk-amenities mt-sm">
-                    <h4 className="text-lg font-bold mb-md" style={{ color: '#423730' }}>Amenities at this desk</h4>
+                    <h4 className="text-lg font-bold mb-md" style={{ color: '#0f172a' }}>Amenities at this desk</h4>
                     <ul className="amenity-list" style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '16px' }}>
                       <li className="flex items-center gap-md" style={{ color: '#444', fontSize: '1.1rem' }}>
                         <Check size={24} color="#4ade80" strokeWidth={3} /> Dual 27" Monitors
@@ -157,7 +157,7 @@ export const SeatInformation = () => {
                   {searchQuery !== '' ? (
                     <div className="search-results animate-fade-in mt-xl">
                       <div className="search-result-item" style={{ display: 'flex', gap: '16px', padding: '16px', border: '1px solid #eee', borderRadius: '8px' }}>
-                        <div className="avatar bg-brown-light text-primary" style={{ width: '48px', height: '48px', borderRadius: '50%', backgroundColor: '#f0e6d2', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', color: '#7b512c' }}>
+                        <div className="avatar bg-brown-light text-primary" style={{ width: '48px', height: '48px', borderRadius: '50%', backgroundColor: '#eff6ff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', color: '#2563eb' }}>
                           {searchQuery.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase()}
                         </div>
                         <div className="result-info">
@@ -168,7 +168,7 @@ export const SeatInformation = () => {
                     </div>
                   ) : (
                     <div className="search-empty text-left flex-grow" style={{ display: 'flex', flexDirection: 'column', paddingTop: '32px' }}>
-                      <User size={54} className="mb-xl" color="#544339" strokeWidth={2.5} style={{ marginBottom: '32px' }} />
+                      <User size={54} className="mb-xl" color="#2563eb" strokeWidth={2.5} style={{ marginBottom: '32px' }} />
                       <p className="m-0" style={{ color: '#444', fontSize: '1.4rem', lineHeight: '1.6' }}>
                         Select a name<br/>
                         to locate<br/>

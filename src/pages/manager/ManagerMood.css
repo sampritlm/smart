@@ -83,7 +83,7 @@
   display: flex;
   align-items: flex-end;
   width: 40px;
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
   border-radius: var(--radius-sm) var(--radius-sm) 0 0;
 }
 

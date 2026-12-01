@@ -164,7 +164,7 @@ export const Navbar = () => {
                         <div className="text-sm font-bold">{result.title}</div>
                         <div className="text-xs text-secondary">{result.subtitle}</div>
                       </div>
-                      <span className="text-xs rounded px-sm py-xs uppercase font-bold" style={{ backgroundColor: 'rgba(139, 90, 43, 0.1)', color: 'var(--color-primary)' }}>{result.type}</span>
+                      <span className="text-xs rounded px-sm py-xs uppercase font-bold" style={{ backgroundColor: 'rgba(37, 99, 235, 0.1)', color: 'var(--color-primary)' }}>{result.type}</span>
                     </div>
                   ))
                 ) : (

@@ -8,7 +8,7 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-color: #f3f2ef;
+  background-color: #f8fafc;
   font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif;
 }
 
@@ -180,7 +180,7 @@
 }
 
 .btn-sign-in {
-  background-color: #8b5a2b;
+  background-color: #2563eb;
   color: white;
   border: none;
   border-radius: 28px;
@@ -194,7 +194,7 @@
 }
 
 .btn-sign-in:hover {
-  background-color: #5c3a21;
+  background-color: #1d4ed8;
 }
 
 .divider-container {
@@ -206,7 +206,7 @@
 .divider-line {
   flex-grow: 1;
   height: 1px;
-  background-color: #e0dfdc;
+  background-color: #e2e8f0;
 }
 
 .divider-text {
@@ -251,7 +251,7 @@
 }
 
 .create-account-link {
-  color: #8b5a2b;
+  color: #2563eb;
   font-weight: 600;
   text-decoration: none;
   margin-left: 4px;
@@ -259,7 +259,7 @@
 
 .create-account-link:hover {
   text-decoration: underline;
-  background-color: rgba(139, 90, 43, 0.08);
+  background-color: rgba(37, 99, 235, 0.08);
   border-radius: 16px;
 }
 
@@ -281,7 +281,7 @@
   font-weight: 800;
   font-size: 28px;
   letter-spacing: -1px;
-  box-shadow: 0 8px 16px rgba(139, 90, 43, 0.2);
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.2);
 }
 
 .login-options {
@@ -327,7 +327,7 @@
 }
 
 .employee-card:hover {
-  border-color: rgba(139, 90, 43, 0.3);
+  border-color: rgba(37, 99, 235, 0.3);
 }
 
 .manager-card:hover {

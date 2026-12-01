@@ -2,40 +2,40 @@
   <rect width="400" height="300" fill="transparent" />
   
   <!-- Sun/Circle Background -->
-  <path d="M 50 200 A 100 100 0 0 1 350 200 Z" fill="#f3d599" />
+  <path d="M 50 200 A 100 100 0 0 1 350 200 Z" fill="#dbeafe" />
   
   <!-- Desk Base -->
-  <rect x="70" y="140" width="260" height="12" rx="2" fill="#8b5a2b" />
+  <rect x="70" y="140" width="260" height="12" rx="2" fill="#2563eb" />
   
   <!-- Left Drawers -->
-  <rect x="80" y="155" width="60" height="40" rx="2" fill="#8b5a2b" />
+  <rect x="80" y="155" width="60" height="40" rx="2" fill="#2563eb" />
   <rect x="85" y="160" width="50" height="10" fill="#ffffff" opacity="0.3" rx="1" />
   <rect x="85" y="175" width="50" height="10" fill="#ffffff" opacity="0.3" rx="1" />
   
   <!-- Right Drawers -->
-  <rect x="260" y="155" width="60" height="40" rx="2" fill="#8b5a2b" />
+  <rect x="260" y="155" width="60" height="40" rx="2" fill="#2563eb" />
   <rect x="265" y="160" width="50" height="10" fill="#ffffff" opacity="0.3" rx="1" />
   <rect x="265" y="175" width="50" height="10" fill="#ffffff" opacity="0.3" rx="1" />
   
   <!-- Office Chair -->
-  <rect x="175" y="120" width="40" height="50" rx="5" fill="#8b5a2b" />
-  <rect x="180" y="170" width="10" height="25" fill="#8b5a2b" />
-  <rect x="165" y="190" width="60" height="5" rx="2" fill="#8b5a2b" />
+  <rect x="175" y="120" width="40" height="50" rx="5" fill="#2563eb" />
+  <rect x="180" y="170" width="10" height="25" fill="#2563eb" />
+  <rect x="165" y="190" width="60" height="5" rx="2" fill="#2563eb" />
   
   <!-- Plant -->
-  <path d="M 300 110 Q 290 100 300 90 Q 310 100 300 110" fill="#8b5a2b" />
-  <path d="M 300 110 Q 310 100 315 110 Q 305 120 300 110" fill="#8b5a2b" />
-  <rect x="295" y="110" width="10" height="15" fill="#8b5a2b" />
-  <rect x="290" y="125" width="20" height="15" rx="2" fill="#8b5a2b" />
+  <path d="M 300 110 Q 290 100 300 90 Q 310 100 300 110" fill="#2563eb" />
+  <path d="M 300 110 Q 310 100 315 110 Q 305 120 300 110" fill="#2563eb" />
+  <rect x="295" y="110" width="10" height="15" fill="#2563eb" />
+  <rect x="290" y="125" width="20" height="15" rx="2" fill="#2563eb" />
   
   <!-- Pen Holder -->
-  <rect x="100" y="120" width="15" height="20" rx="1" fill="#8b5a2b" />
-  <rect x="103" y="105" width="2" height="15" fill="#8b5a2b" />
-  <rect x="110" y="110" width="2" height="10" fill="#8b5a2b" />
+  <rect x="100" y="120" width="15" height="20" rx="1" fill="#2563eb" />
+  <rect x="103" y="105" width="2" height="15" fill="#2563eb" />
+  <rect x="110" y="110" width="2" height="10" fill="#2563eb" />
 
   <!-- Floor Line -->
-  <rect x="60" y="195" width="280" height="3" rx="1" fill="#8b5a2b" />
+  <rect x="60" y="195" width="280" height="3" rx="1" fill="#2563eb" />
 
   <!-- Text -->
-  <text x="200" y="250" text-anchor="middle" font-family="'Arial', sans-serif" font-weight="bold" font-size="42px" letter-spacing="2px" fill="#8b5a2b">SMARTWORKFORCE</text>
+  <text x="200" y="250" text-anchor="middle" font-family="'Arial', sans-serif" font-weight="bold" font-size="42px" letter-spacing="2px" fill="#2563eb">SMARTWORKFORCE</text>
 </svg>

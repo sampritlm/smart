@@ -31,7 +31,7 @@ export const ManagerRecognition = () => {
   const awardTypes = [
     { id: 'star', name: 'Star Performer', points: 100, color: '#F57F17', bgColor: 'rgba(245, 127, 23, 0.15)' },
     { id: 'team', name: 'Team Player', points: 50, color: '#D84315', bgColor: 'rgba(216, 67, 21, 0.15)' },
-    { id: 'innovator', name: 'Innovator', points: 75, color: '#8B5A2B', bgColor: 'rgba(139, 90, 43, 0.15)' }
+    { id: 'innovator', name: 'Innovator', points: 75, color: '#2563EB', bgColor: 'rgba(37, 99, 235, 0.15)' }
   ];
 
   const [leaderboard] = useState(initialLeaderboard);

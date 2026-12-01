@@ -182,9 +182,9 @@
 }
 
 .skill-pill.match {
-  background-color: rgba(139, 90, 43, 0.1);
+  background-color: rgba(37, 99, 235, 0.1);
   color: var(--color-primary);
-  border-color: rgba(139, 90, 43, 0.2);
+  border-color: rgba(37, 99, 235, 0.2);
 }
 
 .view-profile-btn {
@@ -200,7 +200,7 @@
 }
 
 .view-profile-btn:hover {
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
 }
 
 .no-results {

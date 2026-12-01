@@ -49,12 +49,12 @@
 }
 
 .chip:hover {
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
   border-color: var(--color-primary);
 }
 
 .chip.active {
-  background-color: rgba(139, 90, 43, 0.1);
+  background-color: rgba(37, 99, 235, 0.1);
   color: var(--color-primary);
   border-color: var(--color-primary);
 }
@@ -276,7 +276,7 @@
 }
 
 .toggle-btn:hover {
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
   color: var(--color-primary);
 }
 
@@ -302,7 +302,7 @@
 
 .file-upload-area-small:hover {
   border-color: var(--color-primary);
-  background-color: rgba(139, 90, 43, 0.05);
+  background-color: rgba(37, 99, 235, 0.05);
 }
 
 .code-textarea {
